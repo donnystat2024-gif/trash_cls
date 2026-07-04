@@ -1,0 +1,15 @@
+# Основные фреймворки
+torch
+torchvision
+transformers
+ultralytics
+
+# Работа с изображениями и матрицами
+Pillow
+numpy
+
+# Вспомогательные (опционально, но полезно)
+tqdm
+scikit-learn   # для метрик, если понадобится
+matplotlib     # для визуализации (если добавите)
+seaborn       # для графиков
